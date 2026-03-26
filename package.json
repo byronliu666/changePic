@@ -1,0 +1,14 @@
+{
+  "name": "node-webp-converter",
+  "version": "1.0.0",
+  "description": "使用sharp将png和jpg图片批量转换为webp格式的工具",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "sharp": "^0.33.5"
+  }
+}
